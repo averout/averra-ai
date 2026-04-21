@@ -1,16 +1,80 @@
-# React + Vite
+# 🤖 Averra AI 3/100
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I didn’t want to build another boring project.
+So I made something that actually feels like a product.
 
-Currently, two official plugins are available:
+Averra AI is a small toolbox for generating ideas, bios and project texts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Still learning. Still experimenting. Still shipping.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## what it does
 
-## Expanding the ESLint configuration
+* generate bio (for devs / creators)
+* generate project ideas
+* generate README text
+* generate captions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+basically: type → click → get something useful
+
+---
+
+## why I made it
+
+trying to:
+
+* get better at building real UI
+* work with product-like interfaces
+* explore AI-related ideas (even without full AI yet)
+
+also just building consistently.
+
+---
+
+## stack
+
+react + vite
+tailwind (v4 + @tailwindcss/vite)
+framer motion
+lucide icons
+
+---
+
+## run it
+
+```bash
+git clone https://github.com/averout/averra-ai.git
+cd averra-ai
+npm install
+npm run dev
+```
+
+---
+
+## next
+
+* real AI API (OpenAI / etc)
+* multiple results (not just one)
+* dark mode
+* better prompt system
+
+---
+
+## about me
+
+averout
+beginner frontend developer
+
+building small products and learning by doing
+
+telegram: @clqbs
+discord: clos3ddd
+
+---
+
+Averra Notes ✔️
+Averra Links ✔️
+Averra AI ✔️
+
+more coming.
